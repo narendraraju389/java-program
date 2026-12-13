@@ -1,6 +1,6 @@
 public class ThirdHighest
 {
-   public  static void main()
+   public  static void main(String[] args)
    {
        int arr[]= {30,50,20,90,80};
        int firstlargest=Integer.MIN_VALUE;

@@ -1,6 +1,6 @@
 public class SecondHighestArray
 {
-    public static void main()
+    public static void main(String[] args)
     {
         int firstLargest=Integer.MIN_VALUE;
         int secondLargest=Integer.MIN_VALUE;
